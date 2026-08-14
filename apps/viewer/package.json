@@ -1,5 +1,15 @@
 {
   "name": "@amble-gallery/viewer",
   "private": true,
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.2.1"
+  },
+  "dependencies": {
+    "@amble-gallery/core": "workspace:*"
+  },
+  "scripts": {
+  "dev": "vite"
+  }
 }

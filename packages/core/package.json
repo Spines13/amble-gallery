@@ -1,5 +1,14 @@
 {
   "name": "@amble-gallery/core",
   "private": true,
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@babylonjs/core": "^9.20.0",
+    "@babylonjs/loaders": "^9.20.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
 }
