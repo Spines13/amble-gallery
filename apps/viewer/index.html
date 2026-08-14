@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+    
   <head>
     <meta charset="UTF-8" />
     <title>Amble Gallery — Viewer</title>
@@ -8,10 +9,20 @@
       canvas { width: 100%; height: 100%; display: block; touch-action: none; }
     </style>
   </head>
+
   <body>
+
+    <!-- Canvas 3D -->
     <div id="app">
       <canvas id="renderCanvas"></canvas>
     </div>
+
+    <!-- Counter FPS -->
+    <div id="fpsCounter" style="position: fixed; top: 30px; left: 8px; color: lime; font-family: monospace; font-size: 16px; background: rgba(0,0,0,0.5); padding: 4px 8px; z-index: 10;"></div>
+  
+    <!-- Scripts components -->
     <script type="module" src="/src/main.ts"></script>
-  </body>
+
+   </body>
+
 </html>
