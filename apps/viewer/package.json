@@ -10,6 +10,8 @@
     "@amble-gallery/core": "workspace:*"
   },
   "scripts": {
-  "dev": "vite"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   }
 }
