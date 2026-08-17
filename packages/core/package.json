@@ -6,7 +6,8 @@
   "types": "src/index.ts",
   "dependencies": {
     "@babylonjs/core": "^9.20.0",
-    "@babylonjs/loaders": "^9.20.0"
+    "@babylonjs/loaders": "^9.20.0",
+    "@babylonjs/materials": "^9.21.2"
   },
   "devDependencies": {
     "typescript": "^7.0.2"

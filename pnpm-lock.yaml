@@ -15,6 +15,12 @@ importers:
       '@amble-gallery/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@babylonjs/core':
+        specifier: ^9.20.0
+        version: 9.20.0
+      '@babylonjs/loaders':
+        specifier: ^9.20.0
+        version: 9.20.0(@babylonjs/core@9.20.0)(babylonjs-gltf2interface@9.20.0)
     devDependencies:
       typescript:
         specifier: ^7.0.2
@@ -31,6 +37,9 @@ importers:
       '@babylonjs/loaders':
         specifier: ^9.20.0
         version: 9.20.0(@babylonjs/core@9.20.0)(babylonjs-gltf2interface@9.20.0)
+      '@babylonjs/materials':
+        specifier: ^9.21.2
+        version: 9.21.2(@babylonjs/core@9.20.0)
     devDependencies:
       typescript:
         specifier: ^7.0.2
@@ -48,6 +57,11 @@ packages:
     peerDependencies:
       '@babylonjs/core': ^9.0.0
       babylonjs-gltf2interface: ^9.0.0
+
+  '@babylonjs/materials@9.21.2':
+    resolution: {integrity: sha512-YAfnjxJBiEIKLI1nlI4OFtTyir9LjYawZpNEamZxliOW04Uma/VOGT9Hh7ckSun0/6Jz746wauystgJQWY/oYQ==}
+    peerDependencies:
+      '@babylonjs/core': ^9.0.0
 
   '@oxc-project/types@0.144.0':
     resolution: {integrity: sha512-nuhZIOLuI6TFQ32I/WnUx+SCPY7SdSKwgnFHydAuoS1+Z4BRcaP+RRJmGzl9lw+0OFF7UmaESf7KQRXaNLHypg==}
@@ -445,6 +459,10 @@ snapshots:
     dependencies:
       '@babylonjs/core': 9.20.0
       babylonjs-gltf2interface: 9.20.0
+
+  '@babylonjs/materials@9.21.2(@babylonjs/core@9.20.0)':
+    dependencies:
+      '@babylonjs/core': 9.20.0
 
   '@oxc-project/types@0.144.0': {}
 

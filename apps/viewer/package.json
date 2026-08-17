@@ -7,7 +7,9 @@
     "vite": "^8.2.1"
   },
   "dependencies": {
-    "@amble-gallery/core": "workspace:*"
+    "@amble-gallery/core": "workspace:*",
+    "@babylonjs/core": "^9.20.0",
+    "@babylonjs/loaders": "^9.20.0"
   },
   "scripts": {
     "dev": "vite",
